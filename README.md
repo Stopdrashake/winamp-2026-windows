@@ -7,6 +7,8 @@
   <img alt="Version" src="https://img.shields.io/badge/version-5.9.2-informational">
 </p>
 
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
@@ -17,15 +19,16 @@ Under the new shell it is still a straight audio player. MP3, FLAC, AAC, ALAC, W
 
 ## Screenshots
 
-![Winamp 5.9 Now Playing view with recently added and most played albums in the library](screenshots/winamp_2026_now_playing.png)
+![Winamp 5.9 Now Playing view with recently added and most played albums in the library](screenshots/winamp-2026-2.png)
 
-![Winamp Local Library tab with a track search and the album list in the left sidebar](screenshots/winamp_2026_local_library.png)
+![Winamp Local Library tab with a track search and the album list in the left sidebar](screenshots/winamp-2026-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Modern library window:** Now Playing, a local library search box and Audio, Video and Playlist tabs share one dark window; the old playlist editor still opens on its own if you prefer it.
 - **Wide format support:** MP3, FLAC, AAC, ALAC, WAV, OGG, Opus, WMA and M4A play out of the box, with gapless playback and ReplayGain for volume-normalised albums.
@@ -37,7 +40,14 @@ Under the new shell it is still a straight audio player. MP3, FLAC, AAC, ALAC, W
 - **CD ripping and burning:** Rip audio discs to MP3, FLAC or WAV with freedb/tag lookup, and burn playlists back to CD from the same window.
 - **Plug-in base:** Input, output, DSP and visualization plug-ins from the Winamp community still install, including the long-running line of sound tools and visualizers.
 
-## How it works
+## What's new in 5.9.2
+
+- **Modern library window**
+- **Wide format support**
+- **Classic skins**
+- **Equalizer and DSP**
+
+## How to install
 
 1. Press the download button on this page and save the Winamp installer from the landing page, then run winamp_installer.exe on Windows 10 or 11.
 2. Pick the components you want in the installer, choose the language and the install folder, and let it finish. A typical install is about 60 MB.
@@ -116,6 +126,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: winamp 2026 · winamp 2026 free download · winamp 2026 full version · winamp 2026 offline installer · winamp 2026 windows 11 · winamp 2026 windows 10 · winamp 2026 setup · winamp 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
