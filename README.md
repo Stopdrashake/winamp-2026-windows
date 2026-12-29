@@ -29,7 +29,6 @@ Under the new shell it is still a straight audio player. MP3, FLAC, AAC, ALAC, W
 
 ## Features
 
-
 - **Modern library window:** Now Playing, a local library search box and Audio, Video and Playlist tabs share one dark window; the old playlist editor still opens on its own if you prefer it.
 - **Wide format support:** MP3, FLAC, AAC, ALAC, WAV, OGG, Opus, WMA and M4A play out of the box, with gapless playback and ReplayGain for volume-normalised albums.
 - **Classic skins:** Thousands of .wsz skins written for Winamp 2 and 5 still load, and 5.9 ships a handful of its own, so you can turn the modern shell back into the 1999 look.
@@ -126,9 +125,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_winamp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: winamp 2026 · winamp 2026 free download · winamp 2026 full version · winamp 2026 offline installer · winamp 2026 windows 11 · winamp 2026 windows 10 · winamp 2026 setup · winamp 2026 x64*
 
 ## Credits
 
