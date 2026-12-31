@@ -10,7 +10,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_winamp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_winamp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Winamp 2026 is the desktop player as it stands today: version 5.9.2, build 10042, a 12.4 MB installer for Windows 10 and 11. The name goes back to 1997 and the llama still ships with it, but the 5.9 line rebuilt the thing that mattered. The window that greets you is a dark, three-pane layout with Now Playing, a local library search box and tabs for Audio, Video and Playlists, while the classic Bento and skin support from the old days has not gone anywhere.
@@ -24,7 +24,7 @@ Under the new shell it is still a straight audio player. MP3, FLAC, AAC, ALAC, W
 ![Winamp Local Library tab with a track search and the album list in the left sidebar](screenshots/winamp-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_winamp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_winamp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -123,7 +123,7 @@ Turn off the update check in Preferences under the General section. The installe
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_winamp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_winamp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
