@@ -1,120 +1,104 @@
-<p align="center"><img src="screenshots/logo.png" alt="Winamp 2026 logo" width="96"></p>
-<h1 align="center">Winamp 2026</h1>
-<p align="center">The llama is back: free Windows audio player with the classic skins, an equalizer, a local library and Shoutcast radio</p>
+<p align="center"><img src="screenshots/logo.png" alt="ALLPlayer 2026 logo" width="96"></p>
+<h1 align="center">ALLPlayer 2026</h1>
+<p align="center">Free media player for Windows with built-in codecs, automatic subtitle download and playback on two monitors at once</p>
 <p align="center">
-  <img alt="License" src="https://img.shields.io/badge/license-GPL-3.0-blue">
+  <img alt="License" src="https://img.shields.io/badge/license-MPL-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
-  <img alt="Version" src="https://img.shields.io/badge/version-5.9.2-informational">
+  <img alt="Version" src="https://img.shields.io/badge/version-9.6.0.0-informational">
 </p>
-
-<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cv/download_winamp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_allplayer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-Winamp 2026 is the desktop player as it stands today: version 5.9.2, build 10042, a 12.4 MB installer for Windows 10 and 11. The name goes back to 1997 and the llama still ships with it, but the 5.9 line rebuilt the thing that mattered. The window that greets you is a dark, three-pane layout with Now Playing, a local library search box and tabs for Audio, Video and Playlists, while the classic Bento and skin support from the old days has not gone anywhere.
+ALLPlayer 2026 is the current Windows build of ALLCinema's media player, version 9.6.0.0, released on 25 February 2026 as an 88.4 MB installer (ALLPlayerEN.exe) for 32-bit and 64-bit Windows. It plays video and audio without external codec packs, pulls matching subtitles from online services while the file opens, and keeps the usual controls on a single strip below the picture.
 
-Under the new shell it is still a straight audio player. MP3, FLAC, AAC, ALAC, WAV, OGG and Opus open without extra codecs, the 10-band equalizer is one keystroke away, and MilkDrop visualizations still run full screen, reacting to the beat. The media library indexes folders and keeps play history, Smart Views filter by genre, rating or date, and Shoutcast and podcast search sits in the same sidebar, so internet radio does not need a browser. CD ripping to MP3, WAV or FLAC and CD burning are still included. This repository covers the Windows edition: requirements, features, install steps, real screenshots and a short FAQ. It is an independent reference page, and the button above leads to our own download page.
+The window is mostly video, with a control bar at the bottom: play and pause, volume, a seek slider, and a row of menus that open upward from the player rather than pulsing in a separate panel. Those menus cover Screen, Sound, AutoResume, Aspect Ratio, Effects, Color Settings, SnapShot on F12, Playlist, FullScreen on monitor, Language, Preferences and Exit. The picture can be sent to a second monitor or a TV while the controls stay on the first, and DLNA and Chromecast targets appear in the same list as local screens.
+
+Subtitles are the part ALLCinema pushes hardest. The player searches for a matching subtitle file for the loaded video, downloads it, and adjusts display time so lines stay a fraction longer than the audio; a built-in editor edits text, timing and style, and a speech synthesizer can read subtitles aloud. AVI Doctor scans an incomplete or damaged AVI and rebuilds the index so the rest of the file plays. Built-in codecs handle AVI, MKV, MP4, MOV, WMV, MPEG, DivX, XviD, 3GP and AVCHD, the audio side has an equalizer, normaliser and SPDIF or Dolby Digital output, and the same menus convert files, cut and rotate video and download clips from streaming sites. The free build is ad-supported. This repository covers the Windows edition: requirements, feature tour, install-to-first-playback steps, real interface screenshots and a short FAQ. The button above leads to our own download page.
 
 ## Screenshots
 
-![Winamp 5.9 Now Playing view with recently added and most played albums in the library](screenshots/winamp-2026-2.png)
+![ALLPlayer window playing a test video with the bottom menus for screen, sound, aspect ratio and effects](screenshots/allplayer-2026-main.png)
 
-![Winamp Local Library tab with a track search and the album list in the left sidebar](screenshots/winamp-2026-1.png)
+![ALLPlayer Settings dialog on the General tab with subtitle, startup and window options](screenshots/allplayer-2026-settings.png)
 
 <p align="center">
-  <a href="https://software-expert.cv/download_winamp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_allplayer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## Features
+## What's inside
 
-- **Modern library window:** Now Playing, a local library search box and Audio, Video and Playlist tabs share one dark window; the old playlist editor still opens on its own if you prefer it.
-- **Wide format support:** MP3, FLAC, AAC, ALAC, WAV, OGG, Opus, WMA and M4A play out of the box, with gapless playback and ReplayGain for volume-normalised albums.
-- **Classic skins:** Thousands of .wsz skins written for Winamp 2 and 5 still load, and 5.9 ships a handful of its own, so you can turn the modern shell back into the 1999 look.
-- **Equalizer and DSP:** A 10-band equalizer with presets, plus DSP and output plug-in support for crossfade, ReplayGain and WASAPI output.
-- **Visualizations:** MilkDrop 2 runs full screen and reacts to the track, with hundreds of community presets that read audio in real time.
-- **Shoutcast and podcasts:** Browse and search Shoutcast directory stations inside the player, save favourites and subscribe to podcast feeds without opening a browser.
-- **Media library:** Smart Views filter a large collection by genre, year, rating or last played, and the library keeps play counts and ratings across sessions.
-- **CD ripping and burning:** Rip audio discs to MP3, FLAC or WAV with freedb/tag lookup, and burn playlists back to CD from the same window.
-- **Plug-in base:** Input, output, DSP and visualization plug-ins from the Winamp community still install, including the long-running line of sound tools and visualizers.
+- **Built-in codecs:** AVI, MKV, MP4, MOV, WMV, MPEG, DivX, XviD, 3GP and AVCHD play without installing a codec pack.
+- **Automatic subtitles:** Searches online subtitle services for the opened file, downloads the matching set and adjusts line duration so text stays readable.
+- **Subtitle editor and reader:** Edits text, timing and style inside the player, and a speech synthesizer can read subtitles aloud.
+- **AVI Doctor:** Rebuilds the index of an incomplete or damaged AVI so the playable part still opens and can be copied out.
+- **DLNA and Chromecast:** Sends video and audio to DLNA renderers and Chromecast devices on the same network.
+- **Sound processing:** Equalizer, normaliser, 3D surround and SPDIF or Dolby Digital pass-through for external receivers.
+- **Video conversion and download:** Converts between containers and codecs, cuts and rotates clips, and downloads video from streaming sites.
+- **Two monitors and skins:** Plays on one screen while the control panel stays on another, with skins for the player and media library.
 
-## What's new in 5.9.2
+## How it works
 
-- **Modern library window**
-- **Wide format support**
-- **Classic skins**
-- **Equalizer and DSP**
-
-## How to install
-
-1. Press the download button on this page and save the Winamp installer from the landing page, then run winamp_installer.exe on Windows 10 or 11.
-2. Pick the components you want in the installer, choose the language and the install folder, and let it finish. A typical install is about 60 MB.
-3. Launch Winamp: the Music Library comes up first. Point it at your music folders, or skip that and use File -> Play File / Add Folder for a quick listen.
-4. Switch between Audio, Video and Playlist tabs, and search the library with the box in the top bar. Double-click to play, right-click for queue and rating.
-5. Open Options -> Skins to load a classic .wsz skin or a bundled one, and Tools -> Equalizer to adjust the tone of the current output.
-6. For streaming audio, open the Shoutcast or Podcast section of the library, search, and add the station to your playlist.
+1. Press the download button on this page and get the ALLPlayer 2026 installer from the landing page, then run ALLPlayerEN.exe and finish the wizard, opting out of any extra offers.
+2. Launch the player and use the folder button or drag a video onto the window to open it; the file joins the playlist in the lower bar.
+3. Right-click the picture or use the bottom menus for Audio Track, Subtitles, Aspect Ratio, Effects and Screen, and press F12 for a snapshot.
+4. Open Preferences to set language, subtitle download, skin, startup behaviour and the folder for converted files.
+5. Use the Tools menu for the subtitle editor, AVI Doctor, converter and downloader, then save the current playlist when you close the app.
 
 ## Requirements
 
 | Component | Supported | Preferred |
 |---|---|---|
-| Operating System | Windows 7 SP1, 8.1, 10 or 11 | Windows 10/11 x64 |
-| Processor | Any x86 CPU from the last decade | Dual-core 2 GHz or faster |
-| Memory (RAM) | 512 MB | 2 GB or more with a large library |
-| Disk Space | About 60 MB for the player, 12.4 MB installer | SSD with room for music files |
-| Sound | Any DirectSound compatible output device | ASIO or WASAPI output for bit-perfect playback |
-| Network | Optional, only for Shoutcast radio, podcasts and updates | Broadband for lossless radio streams |
+| Operating System | Windows 7, 8, 8.1, 10 or 11 | Windows 11 or Windows 10 (64-bit) |
+| Processor | Dual-core x86 or x64 CPU | Quad-core CPU with hardware video decoding |
+| Memory (RAM) | 1 GB minimum | 4 GB or more for HD and 4K playback |
+| Disk Space | About 300 MB for the program | SSD with room for downloaded subtitles and converted files |
+| Graphics | DirectX 9-capable GPU | DirectX 11 GPU for hardware decoding and two monitors |
+| Network | Optional; needed for subtitle download, online video and casting | Broadband connection for HD streams |
 
 ## Compatibility
 
-- Windows 7 SP1 through Windows 11, 32-bit and 64-bit; the 5.9 line targets Windows 10/11
-- Audio formats: MP3, FLAC, AAC, ALAC, WAV, OGG, Opus, WMA, M4A, APE and more through bundled input plug-ins
-- Video playback of MP4 and codec-pack formats when the extra video component is installed
-- Classic .wsz skins and modern skins, plus input, DSP and visualization plug-ins
-- CD drives for ripping and burning; DirectSound, WASAPI and ASIO output devices
+- Windows 7, 8, 8.1, 10 and 11, both 32-bit and 64-bit editions
+- Video: AVI, MKV, MP4, MOV, WMV, MPEG, DivX, XviD, 3GP and AVCHD, plus DVD playback
+- Audio: MP3, AAC, FLAC, WMA, OGG and WAV with equalizer and SPDIF output
+- Casting to DLNA renderers and Chromecast devices on the local network
+- Subtitle formats: SRT, ASS, SSA and subtitles downloaded from online services
 
 ## FAQ
 
 <details>
-<summary>Is Winamp 2026 free?</summary>
+<summary>Is ALLPlayer 2026 free?</summary>
 
-Yes. The desktop player is free to download and use, with no trial timer and no watermark. The company sells a separate Winamp for Artists service for musicians, and that is not needed to play music. The installer is not hosted here, the button above points to our download page.
-
-</details>
-
-<details>
-<summary>What is the latest Winamp version?</summary>
-
-Version 5.9.2, build 10042, is the current Windows build. It is the release that brought the redesigned dark library window, local library search and the return of Shoutcast and podcast browsing inside the player.
+Yes, the player is free and ad-supported: ads appear in the installer and the interface. There is no account and no paid tier for playback.
 
 </details>
 
 <details>
-<summary>Do old Winamp skins and plug-ins still work?</summary>
+<summary>Does ALLPlayer play MKV and MP4 without extra codecs?</summary>
 
-Mostly yes. Winamp 2 and 5 classic skins (.wsz) load through Options -> Skins, and the common input, DSP and visualization plug-ins install as before. Plug-ins built for 64-bit Winamp need a 64-bit build of the plug-in.
-
-</details>
-
-<details>
-<summary>Can Winamp play FLAC and other lossless files?</summary>
-
-Yes. FLAC, ALAC and WAV decode natively, and gapless playback keeps the gap out between continuous tracks.
+Yes. Codecs for AVI, MKV, MP4, MOV and the common modern formats are bundled, so a fresh install plays them directly.
 
 </details>
 
 <details>
-<summary>Does it work without an internet connection?</summary>
+<summary>How does subtitle download work?</summary>
 
-Local playback, the library, equalizer, skins and CD ripping all work offline. Shoutcast radio, podcast feeds and software updates need a connection.
+When a video opens, the player searches online subtitle services by file name and length, fetches the matching subtitle and displays it with adjusted timing; you can still pick another file manually.
 
 </details>
 
 <details>
-<summary>How do I keep Winamp from auto-updating?</summary>
+<summary>Can it play a video on a TV from my PC?</summary>
 
-Turn off the update check in Preferences under the General section. The installer can also be deployed offline on machines that never see the internet.
+Yes, over DLNA or Chromecast on the same network, or with a cable to a second monitor; the control panel can stay on the primary screen.
+
+</details>
+
+<details>
+<summary>What is AVI Doctor?</summary>
+
+A repair tool for incomplete or damaged AVI files. It rebuilds the file index so the remaining footage opens and can be converted or trimmed.
 
 </details>
 
@@ -123,13 +107,9 @@ Turn off the update check in Preferences under the General section. The installe
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cv/download_winamp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_allplayer-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-## Credits
-
-This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
-Released under the GPL-3.0 License. Copyright (c) 2026 Petr Svoboda.
+Released under the MPL-2.0 License. Copyright (c) 2026 Alexey Petrov.
